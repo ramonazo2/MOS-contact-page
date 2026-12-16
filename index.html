@@ -338,6 +338,7 @@
 <!-- ==========================================
      PÁGINA DE CONTATO
      ========================================== -->
+     <body>
 
 <div class="mosaic-contact-page">
 
@@ -626,3 +627,20 @@
     </section>
 
 </div>
+
+
+<script>
+document.querySelector('.mosaic-assistant-button').addEventListener('click', function(e) {
+  e.preventDefault();
+
+  const chatbot = document.querySelector('.znv-chat');
+  const shadowRoot = chatbot?.shadowRoot;
+  const chatButton = shadowRoot?.querySelector('button[aria-label="Abrir chat"]');
+
+  if (chatButton) {
+    chatButton.click();
+  }
+});
+</script>
+<script src="https://static.zenvia.com/embed/js/zenvia-chat.min.js"></script><script>var chat = new ZenviaChat('7b6a33a6401bf38fca1bff58581fc15d').embedded('button').build();</script>
+</body>
