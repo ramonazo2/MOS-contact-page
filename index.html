@@ -1,0 +1,628 @@
+<style>
+/* ==========================================
+   PÁGINA DE CONTATO
+   ========================================== */
+
+.mosaic-contact-page {
+    margin: 0;
+    padding: 0;
+    color: #111111;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.mosaic-contact-page * {
+    box-sizing: border-box;
+}
+
+.mosaic-contact-page h1,
+.mosaic-contact-page h2,
+.mosaic-contact-page h3,
+.mosaic-contact-page p {
+    margin-top: 0;
+}
+
+.mosaic-contact-container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+
+/* ==========================================
+   HERO
+   ========================================== */
+
+.mosaic-contact-hero {
+    background: #9DB77E;
+    padding: 68px 0;
+}
+
+.mosaic-contact-hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.mosaic-contact-hero-copy {
+    width: 34%;
+}
+
+.mosaic-contact-hero-copy h1 {
+    margin-bottom: 20px;
+    font-size: 43px;
+    line-height: 1.1;
+    font-weight: 400;
+}
+
+.mosaic-contact-hero-copy p {
+    max-width: 340px;
+    margin-bottom: 0;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.mosaic-contact-hero-image {
+    width: 66%;
+}
+
+.mosaic-contact-hero-image img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+
+/* ==========================================
+   VIRTUAL ASSISTANT
+   ========================================== */
+
+.mosaic-assistant {
+    background: #ffffff;
+    padding: 55px 20px 58px;
+    text-align: center;
+}
+
+.mosaic-assistant h2 {
+    margin-bottom: 30px;
+    font-size: 29px;
+    line-height: 1.25;
+    font-weight: 400;
+}
+
+.mosaic-assistant-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e1e1e1;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    text-decoration: none;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.mosaic-assistant-button:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+    transform: translateY(-2px);
+}
+
+.mosaic-assistant-button img {
+    display: block;
+    width: 180px;
+    height: auto;
+}
+
+
+/* ==========================================
+   OUTRAS FORMAS DE ENTRAR EM CONTATO
+   ========================================== */
+
+.mosaic-contact-options {
+    background: #E7EDDF;
+    padding: 55px 0 75px;
+}
+
+.mosaic-contact-heading {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.mosaic-contact-heading h2 {
+    margin-bottom: 14px;
+    font-size: 29px;
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.mosaic-contact-heading p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   CARD GRID
+   ========================================== */
+
+.mosaic-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+
+/* ==========================================
+   REUSABLE CARD COMPONENT
+   ========================================== */
+
+.mosaic-contact-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 230px;
+    padding: 18px 18px 20px;
+    background: #ffffff;
+    border: 1px solid #d4d7d1;
+    justify-content: start;
+}
+
+.mosaic-card-icon {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    margin-bottom: 16px;
+    background: #D6D9E0;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.mosaic-contact-card h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 1.25;
+    font-weight: 400;
+}
+
+.mosaic-contact-card p {
+    margin-bottom: 18px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.mosaic-card-links {
+    padding-top: 13px;
+    border-top: 1px solid #d9dcda;
+}
+
+.mosaic-card-links a {
+    display: block;
+    margin-bottom: 9px;
+    color: #758600;
+    font-size: 12px;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.mosaic-card-links a:last-child {
+    margin-bottom: 0;
+}
+
+.mosaic-card-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Small link icon */
+
+.mosaic-link-icon {
+    display: inline-block;
+    width: 15px;
+    margin-right: 3px;
+    color: #758600;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   TABLET
+   ========================================== */
+
+@media screen and (max-width: 900px) {
+
+    .mosaic-contact-container {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .mosaic-contact-hero-inner {
+        gap: 40px;
+    }
+
+    .mosaic-contact-hero-copy {
+        width: 38%;
+    }
+
+    .mosaic-contact-hero-image {
+        width: 62%;
+    }
+
+    .mosaic-contact-hero-copy h1 {
+        font-size: 38px;
+    }
+
+    .mosaic-contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media screen and (max-width: 650px) {
+
+    .mosaic-contact-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .mosaic-contact-hero {
+        padding: 40px 0;
+    }
+
+    .mosaic-contact-hero-inner {
+        display: block;
+    }
+
+    .mosaic-contact-hero-copy,
+    .mosaic-contact-hero-image {
+        width: 100%;
+    }
+
+    .mosaic-contact-hero-copy {
+        margin-bottom: 28px;
+    }
+
+    .mosaic-contact-hero-copy h1 {
+        font-size: 36px;
+    }
+
+    .mosaic-contact-hero-copy p {
+        font-size: 16px;
+    }
+
+    .mosaic-contact-hero-image img {
+        height: 220px;
+    }
+
+    .mosaic-assistant {
+        padding: 45px 20px;
+    }
+
+    .mosaic-assistant h2,
+    .mosaic-contact-heading h2 {
+        font-size: 25px;
+    }
+
+    .mosaic-assistant-button {
+        width: 155px;
+        height: 155px;
+    }
+
+    .mosaic-contact-options {
+        padding-top: 45px;
+    }
+
+    .mosaic-contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+
+
+<!-- ==========================================
+     PÁGINA DE CONTATO
+     ========================================== -->
+
+<div class="mosaic-contact-page">
+
+
+    <!-- HERO -->
+
+    <section class="mosaic-contact-hero">
+
+        <div class="mosaic-contact-container mosaic-contact-hero-inner">
+
+            <div class="mosaic-contact-hero-copy">
+
+                <h1>Conecte-se</h1>
+
+                <p>
+                   Estamos aqui para ajudar. Entre em contato com o Assistente Virtual da Mosaic para obter ajuda rápida ou selecione abaixo a opção de contato mais adequada. Aguardamos seu contato.
+                </p>
+
+            </div>
+
+
+            <div class="mosaic-contact-hero-image">
+
+                <!-- REPLACE WITH FINAL HERO IMAGE -->
+                <img
+                    src="https://placehold.co/900x360"
+                    alt="Entre em contato com a Mosaic">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIRTUAL ASSISTANT -->
+
+    <section class="mosaic-assistant">
+
+        <div class="mosaic-contact-container">
+
+            <h2>Clique aqui para falar com o Assistente Virtual da Mosaic</h2>
+
+            <a
+                href="#"
+                class="mosaic-assistant-button"
+                aria-label="Converse com o Assistente Virtual da Mosaic">
+
+                <img
+                    src="https://mosaicco.com.br/images/admin/logo-project-white.png"
+                    alt="Assistente virtual da Mosaic">
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUTRAS FORMAS DE ENTRAR EM CONTATO -->
+
+    <section class="mosaic-contact-options">
+
+        <div class="mosaic-contact-container">
+
+            <div class="mosaic-contact-heading">
+
+                <h2>Outras formas de entrar em contato</h2>
+
+                <p>
+                    Explore os canais disponíveis para falar com a Mosaic, obter informações
+                    sobre produtos e soluções e encontrar o atendimento mais adequado para sua necessidade.
+                </p>
+                <br>
+
+            </div>
+
+
+            <!-- CARDS -->
+
+            <div class="mosaic-contact-grid">
+
+
+                <!-- CARD 1 -->
+
+                <div class="mosaic-contact-card">
+
+                    <div class="mosaic-card-icon">◎</div>
+
+                    <h3>Institucional</h3>
+
+                    <p>
+                        Siga a Mosaic em seus principais canais sociais e acompanhe as novidades.
+                    </p>
+
+                    <div class="mosaic-card-links">
+
+                        <a href="https://www.instagram.com/mosaicnobrasil" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            Instagram
+                        </a>
+
+                        <a href="https://www.linkedin.com/company/mosaicbr/" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            LinkedIn
+                        </a>
+
+                        <a href="https://www.facebook.com/MosaicnoBrasil" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            Facebook
+                        </a>
+
+                        <a href="mailto:assuntos.corporativos@mosaicco.com">
+                            <span class="mosaic-link-icon">↳</span>
+                            E-mail
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+
+                <div class="mosaic-contact-card">
+
+                    <div class="mosaic-card-icon">◉</div>
+
+                    <h3>Produtos e Soluções</h3>
+
+                    <p>
+                        Conheça os canais de produtos e soluções da Mosaic.
+                    </p>
+                    <br>
+
+                    <div class="mosaic-card-links">
+
+                        <a href="https://www.nutricaodesafras.com.br/" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            nutricaodesafras.com.br
+                        </a>
+
+                        <a href="https://nutrimosaic.com.br/" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            nutrimosaic.com.br
+                        </a>
+
+                        <a href="https://www.nutrivantagens.com.br/" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            nutrivantagens.com.br
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+
+                <div class="mosaic-contact-card">
+
+                    <div class="mosaic-card-icon">◌</div>
+
+                    <h3>Atendimento ao Cliente</h3>
+
+                    <p>
+                        Fale com nossa equipe de atendimento para suporte e assistência.
+                    </p>
+
+                    <div class="mosaic-card-links">
+
+                        <a href="tel:+551131982227">
+                            <span class="mosaic-link-icon">↳</span>
+                            Telefone: (11) 3198-2227
+                        </a>
+
+                        <a href="https://wa.me/553433522150" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            WhatsApp: (34) 3352-2150
+                        </a>
+
+                        <a href="mailto:centraldeatendimento.csc@mosaicco.com">
+                            <span class="mosaic-link-icon">↳</span>
+                            E-mail
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 4 -->
+
+                <div class="mosaic-contact-card">
+
+                    <div class="mosaic-card-icon">✦</div>
+
+                    <h3>Assessoria de Imprensa</h3>
+
+                    <p>
+                        Fale com a área de comunicação e imprensa da Mosaic.
+                    </p>
+                    <br>
+
+                    <div class="mosaic-card-links">
+
+                        <a href="mailto:mosaic@cdn.com.br">
+                            <span class="mosaic-link-icon">↳</span>
+                            CDN Comunicação - Beatriz Oliveira
+                        </a>
+
+                        <a href="tel:+5511994773030">
+                            <span class="mosaic-link-icon">↳</span>
+                            Telefone: (11) 99477-3030
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 5 -->
+
+                <div class="mosaic-contact-card">
+
+                    <div class="mosaic-card-icon">◆</div>
+
+                    <h3>EthicsPoint</h3>
+
+                    <p>
+                        Canal de ética e comunicação para dúvidas e preocupações de compliance.
+                    </p>
+
+                    <div class="mosaic-card-links">
+
+                        <a href="https://www.mosaic.ethicspoint.com/" target="_blank" rel="noreferrer">
+                            <span class="mosaic-link-icon">↳</span>
+                            EthicsPoint
+                        </a>
+
+                        <a href="mailto:centraldeatendimento.csc@mosaicco.com">
+                            <span class="mosaic-link-icon">↳</span>
+                            E-mail
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 6 -->
+
+                <div class="mosaic-contact-card">
+
+                    <div class="mosaic-card-icon">◈</div>
+
+                    <h3>Canal de Ética</h3>
+
+                    <p>
+                        Entre em contato com a linha de denúncia ética no Brasil ou no Paraguai.
+                    </p>
+
+                    <div class="mosaic-card-links">
+
+                        <a href="tel:+552120383256">
+                            <span class="mosaic-link-icon">↳</span>
+                            0212-038-3256 (Brasil)
+                        </a>
+
+                        <a href="tel:+595217285020">
+                            <span class="mosaic-link-icon">↳</span>
+                            021-728-5020 (Paraguai)
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+            <!-- END CARDS -->
+
+
+        </div>
+
+    </section>
+
+</div>
